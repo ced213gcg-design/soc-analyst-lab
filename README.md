@@ -1,44 +1,15 @@
 # SOC Analyst Lab
 
-This repository documents my hands-on practice learning the responsibilities of a Security Operations Center (SOC) analyst. The goal of this lab is to simulate real-world cybersecurity monitoring and incident investigation tasks.
+A **CCC-LIVE-CYBERVERSE** learning repository for entry-level SOC investigation and analyst documentation.
 
-## Objectives
+## Review the completed write-ups
 
-• Understand how security alerts are generated  
-• Practice analyzing system and network logs  
-• Identify suspicious behavior and potential threats  
-• Document investigation steps clearly  
-• Develop incident response thinking
+| Scenario | Case study |
+| --- | --- |
+| A suspicious login needs triage | [SOC investigation](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/soc_investigation_lab.md) |
+| Failed sign-ins may precede a successful one | [Authentication log analysis](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/log_analysis_lab.md) |
+| A workstation shows a suspicious process | [Incident response exercise](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/incident_response_lab.md) |
 
-## Skills Demonstrated
+These are documented learning exercises. The linked portfolio holds the case write-ups so readers do not need to hunt through duplicate material.
 
-• Log analysis  
-• Threat detection  
-• Incident documentation  
-• Security monitoring fundamentals  
-• Analytical problem solving
-
-## Lab Activities
-
-### 1. Suspicious Login Investigation
-Analyzing authentication logs to identify unauthorized access attempts.
-
-### 2. Network Traffic Monitoring
-Reviewing simulated network traffic to detect anomalies.
-
-### 3. Incident Response Report
-Documenting a security event and outlining response procedures.
-
-### 4. Threat Detection Exercise
-Identifying indicators of compromise within system activity logs.
-
-## Tools Used
-
-• Linux command line  
-• Log file analysis  
-• Network monitoring concepts  
-• Security investigation methodology
-
-## Purpose
-
-This project is part of my cybersecurity portfolio to demonstrate practical security analysis and incident response thinking as I work toward becoming a Security Operations Center (SOC) analyst.
+[Portfolio index](https://github.com/ced213gcg-design/cyber-operations-portfolio#start-here) · [Cedrick’s profile](https://github.com/ced213gcg-design)
